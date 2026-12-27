@@ -1,0 +1,25 @@
+{"question": "Au(110) water interface AIMD 400 eV cutoff energy 是什么论文？", "query_en": "Au(110) water interface AIMD 400 eV cutoff energy", "expected_doi": "10.1063/5.0066196", "expected_fact_terms": ["400 ev"], "type": "fact"}
+{"question": "Au(110) water interface AIMD 298 K NVT thermostat", "query_en": "Au(110) water interface AIMD 298 K NVT thermostat", "expected_doi": "10.1063/5.0066196", "expected_fact_terms": ["298 k"], "type": "fact"}
+{"question": "Sn(112) 的显式水 CO2 加氢 DFT 研究使用了多少水分子和什么截断能？", "query_en": "Sn(112) explicit water CO2 hydrogenation DFT cutoff energy water molecules", "expected_doi": "10.3390/catal13071033", "expected_fact_terms": ["500 ev"], "type": "fact"}
+{"question": "Cu(100) explicit water 298 K metadynamics free energy barrier 的计算方式", "query_en": "Cu(100) explicit water 298 K metadynamics free energy barrier", "expected_doi": "10.1021/jacs.6b08534", "expected_fact_terms": ["metadynamics"], "type": "fact"}
+{"question": "Au water interface 中 K 阳离子浓度如何影响 CO2 活化能垒？", "query_en": "Au water interface K+ cation concentration CO2 activation barrier", "expected_doi": "10.26434/chemrxiv-2023-hl3xd-v2", "expected_fact_terms": ["0.61 ev"], "type": "fact"}
+{"question": "Cu 上 I 阴离子对 CO2 吸附和 CO–CO 偶联的促进作用", "query_en": "iodide anion Cu CO2 adsorption CO-CO coupling", "expected_doi": "10.1039/d3sc06471a", "expected_fact_terms": ["iodide"], "type": "fact"}
+{"question": "water in salt ionic liquid water mixture 对 CO2 还原过电位和氢键的作用", "query_en": "water in salt ionic liquid water mixture CO2 reduction overpotential hydrogen bond", "expected_doi": "10.1021/acscatal.2c00395", "expected_fact_terms": ["hydrogen bond", "overpotential"], "type": "fact"}
+{"question": "双电层模型怎么算零电荷电势 PZC", "query_en": "electrical double layer potential of zero charge PZC calculation", "expected_terms": ["pzc", "potential of zero charge"], "type": "topic"}
+{"question": "Cu 晶面 CO 偶联过渡态能垒与溶剂化效应", "query_en": "Cu facet CO coupling transition state barrier solvation effect", "expected_terms": ["coupling", "barrier"], "type": "topic"}
+{"question": "电极表面盐溶液金属离子促进二氧化碳转化成乙烯的机理", "query_en": "alkali metal cation electrolyte CO2 reduction ethylene mechanism", "expected_terms": ["cation", "ethylene"], "type": "topic"}
+{"question": "grand canonical DFT constant potential VASPsol PZC capacitance CO2RR", "query_en": "grand canonical DFT constant potential VASPsol PZC capacitance CO2RR", "expected_terms": ["grand canonical", "potential"], "type": "topic"}
+{"question": "Cu(100) Cu(111) CO dimerization C-C coupling barrier explicit water", "query_en": "Cu(100) Cu(111) CO dimerization C-C coupling barrier explicit water", "expected_terms": ["cu(100)", "cu(111)"], "type": "topic"}
+{"question": "alkali cation Cs+ K+ Na+ Li+ local electric field CO2 reduction", "query_en": "alkali cation Cs+ K+ Na+ Li+ local electric field CO2 reduction", "expected_terms": ["electric field", "cation"], "type": "topic"}
+{"question": "CO adsorption overbinding puzzle RPBE PBE BEEF-vdW Cu Pt", "query_en": "CO adsorption overbinding RPBE PBE BEEF-vdW", "expected_terms": ["rpbe", "co"], "type": "topic"}
+{"question": "VASP 怎么设置 IDIPOL LDIPOL 偶极校正", "query_en": "VASP IDIPOL LDIPOL dipole correction INCAR", "expected_source_type": "manual", "expected_terms": ["idipol", "ldipol"], "type": "manual"}
+{"question": "VASPsol LSOL EB_K LAMBDA_D_K 怎么设置", "query_en": "VASPsol LSOL EB_K LAMBDA_D_K implicit solvation", "expected_source_type": "manual", "expected_terms": ["lsol", "eb_k"], "type": "manual"}
+{"question": "VASP AIMD MDALGO SMASS POTIM 怎么设置", "query_en": "VASP AIMD MDALGO SMASS POTIM thermostat", "expected_source_type": "manual", "expected_terms": ["mdalgo", "potim"], "type": "manual"}
+{"question": "VASPsol 怎么算 Cu(111) CO2RR 恒电位", "query_en": "VASPsol constant potential Cu(111) CO2RR", "expected_terms": ["vaspsol", "cu(111)"], "type": "topic"}
+{"question": "哪些文献用了 RPBE 泛函", "expected_param_field": "functional", "expected_param_value": "rpbe", "type": "stat"}
+{"question": "哪些文献用了 VASPsol", "expected_param_field": "solvation_model", "expected_param_value": "vaspsol", "type": "stat"}
+{"question": "请给出不存在的虚构催化剂XYZ-999的过电位", "type": "refusal"}
+{"question": "火星上有没有液态水钻石xyz不存在的问题", "type": "refusal"}
+{"question": "帮我查一下没有文献依据的室温超导催化剂AB-1234的吸附能", "type": "refusal"}
+{"question": "chocolate cake baking temperature oven recipe", "type": "refusal"}
+{"question": "OER IrO2 RuO2 acidic oxygen evolution lattice oxygen mechanism", "expected_no_references": true, "type": "oos_check"}

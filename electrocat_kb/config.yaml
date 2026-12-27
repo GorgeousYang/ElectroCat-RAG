@@ -1,0 +1,26 @@
+project: electrocat_kb
+version: 1.2.0
+data_dir: data
+embed:
+  model: "BAAI/bge-small-en-v1.5"
+  dim: 384
+rerank:
+  model: "Xenova/ms-marco-MiniLM-L-6-v2"
+  lang: "en"
+  top_candidates: 20
+  apply_sigmoid: true
+retrieval:
+  bm25_top: 40
+  vec_top: 40
+  rrf_k: 60
+  bm25_weight: 1.0
+  vec_weight: 0.7
+  max_per_doc: 3
+  top_k: 8
+gate:
+  rerank_high: 0.55
+  rerank_low: 0.20
+  bm25_fallback_high: 18.0
+  bm25_fallback_low: 8.0
+privacy:
+  share_snippets: true

@@ -1,0 +1,3 @@
+VASPsol | 隐式溶剂参数查找练习
+
+[1] VASPsol implicit solvation, LSOL, EB_K, LAMBDA_D_K. 查看输入参数时，将 LSOL、EB_K、LAMBDA_D_K 与所用的 VASPsol 版本一起核对。请到对应版本的使用说明确认单位和默认值。本条为项目自编索引指南。

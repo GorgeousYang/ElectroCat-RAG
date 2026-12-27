@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.sqlite binary
+*.npy binary
+electrocat_kb/data/sample/*.txt -text -whitespace

@@ -1,0 +1,3 @@
+VASP | NELM 检索练习
+
+[1] VASP INCAR electronic self-consistency: NELM. 要核查电子自洽的最大迭代步数，请在 VASP Wiki 查看 NELM 标签，并区分电子步与离子步。这条项目自编的索引指南只用于演示定位流程，不提供默认值。
